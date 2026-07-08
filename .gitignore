@@ -1,0 +1,58 @@
+# Environment variables
+
+.env
+
+# Python cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+
+venv/
+env/
+.venv/
+
+# IDE files
+
+.vscode/
+.idea/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+
+.ipynb_checkpoints/
+
+# Logs
+
+*.log
+
+# Build files
+
+build/
+dist/
+*.egg-info/
+
+# Test images (optional)
+
+test_images/
+samples/
+
+# Model files (for future ML versions)
+
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
+
+# Temporary files
+
+*.tmp
+temp/
